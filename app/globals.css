@@ -104,6 +104,7 @@ h2 em { color: #d9a17c; }
   .footer { padding: 25px 7%; flex-wrap: wrap; }
   .footer > span { order: 3; width: 100%; }
 }
+@media (hover: none) { .hero-motion { opacity: 1; } .hero-still { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
