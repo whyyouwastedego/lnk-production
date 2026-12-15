@@ -7,6 +7,7 @@ export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const oldGameImages = [
     "/images/самая первая на главном.png",
+    "/images/Тихий разговор на лестнице.png",
     "/images/last-day-summer-still.webp",
     "/images/Аниме на закате_ трое на крыше гаражей.png",
     "/images/Аниме-портрет на фоне гаражей на закате.png",
