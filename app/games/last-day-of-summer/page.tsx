@@ -48,13 +48,6 @@ export default function LastDayOfSummerPage() {
         </div>
       </section>
 
-      <section className="title-game-details">
-        <div><span>ЖАНР</span><strong>Визуальная новелла</strong></div>
-        <div><span>ТЕМЫ</span><strong>Дружба · Первая любовь · Взросление</strong></div>
-        <div><span>СТУДИЯ</span><strong>LNK Production</strong></div>
-        <div><span>СТАТУС</span><strong>Издано</strong></div>
-      </section>
-
       <footer className="footer">
         <a className="footer-brand" href="/">lnk<span>.</span></a>
         <span>© 2026 LNK PRODUCTION. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>
