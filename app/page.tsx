@@ -34,7 +34,7 @@ export default function Home() {
         <div className="sp-featured-image" />
         <div className="sp-featured-shade" />
         <div className="sp-featured-copy">
-          <h1 id="featured-title">Последний<br /><em>день лета</em></h1>
+          <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title">Последний<br /><em>день лета</em></h1></a>
         </div>
       </section>
 
