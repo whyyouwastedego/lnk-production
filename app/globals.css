@@ -1644,3 +1644,64 @@ body { border-top:0 !important; }
   .hero-slide-indicator button { width:17px; }
   .hero-slide-indicator button.active { width:22px; }
 }
+
+
+/* Final carousel correction: one fixed editorial text anchor on every slide. */
+.sp-featured.hero-copy-aligned .sp-featured-copy {
+  position:absolute !important;
+  left:8% !important;
+  right:auto !important;
+  top:50% !important;
+  bottom:auto !important;
+  width:min(42vw,680px) !important;
+  max-width:680px !important;
+  transform:translateY(-43%) !important;
+  text-align:left !important;
+  z-index:5 !important;
+}
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 {
+  align-items:flex-start !important;
+  text-align:left !important;
+}
+.sp-featured.hero-copy-aligned .featured-description {
+  text-align:left !important;
+}
+/* Calm, static chevrons: no bounce, glow, scaling or decorative motion. */
+.sp-featured .hero-carousel-controls button,
+.sp-featured .hero-carousel-controls button:hover,
+.sp-featured .hero-carousel-controls button:focus-visible {
+  animation:none !important;
+  filter:none !important;
+  box-shadow:none !important;
+  transition:opacity .18s ease !important;
+}
+.sp-featured .hero-carousel-controls button:not(:disabled):hover {
+  transform:none !important;
+  opacity:1 !important;
+}
+.sp-featured .hero-carousel-controls button:disabled {
+  opacity:.3 !important;
+  pointer-events:none !important;
+}
+/* Horror teasers stay atmospheric, but the actual photographs remain readable. */
+.sp-featured.horror-preview .sp-featured-image,
+.sp-featured.horror-ui-corrupted .sp-featured-image {
+  filter:blur(1.7px) brightness(.76) saturate(.78) contrast(1.04) !important;
+  transform:scale(1.035) !important;
+}
+.sp-featured.horror-preview .sp-featured-shade,
+.sp-featured.horror-ui-corrupted .sp-featured-shade {
+  background:
+    linear-gradient(90deg,rgba(3,8,6,.28),rgba(3,8,6,.06) 55%,rgba(3,8,6,.2)),
+    linear-gradient(0deg,rgba(2,6,4,.34),rgba(4,8,6,.06) 58%,rgba(2,5,4,.12)) !important;
+}
+@media(max-width:760px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:7% !important;
+    right:7% !important;
+    top:auto !important;
+    bottom:15% !important;
+    width:86% !important;
+    transform:none !important;
+  }
+}
