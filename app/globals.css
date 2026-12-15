@@ -20,7 +20,7 @@ button { font: inherit; }
 .brand-mark { font-size: 32px; font-weight: 700; letter-spacing: -3px; line-height: 1; }
 .brand-mark span, .footer-brand span { color: var(--orange); }
 .brand-caption { font-size: 9px; letter-spacing: 2.2px; color: var(--muted); border-left: 1px solid #55463b; padding-left: 12px; }
-.navigation { display: flex; gap: 42px; margin-left: 10%; }
+.navigation { display: flex; gap: 42px; position: absolute; left: 50%; transform: translateX(-50%); margin-left: 0; }
 .navigation a, .topbar-cta { font-size: 10px; letter-spacing: 1.7px; color: #d8cabe; transition: color .25s; }
 .navigation a:hover, .topbar-cta:hover { color: var(--orange); }
 .topbar-cta { display: flex; gap: 12px; align-items: center; border-bottom: 1px solid #70503e; padding-bottom: 8px; }
@@ -78,7 +78,7 @@ h2 em { color: #d9a17c; }
 
 @media (max-width: 760px) {
   .topbar { height: 70px; padding: 0 6%; }
-  .navigation { display: none; position: absolute; top: 70px; left: 0; right: 0; margin: 0; padding: 28px 6%; background: #211d1a; flex-direction: column; gap: 24px; }
+  .navigation { display: none; position: absolute; top: 70px; left: 0; right: 0; transform: none; margin: 0; padding: 28px 6%; background: #211d1a; flex-direction: column; gap: 24px; }
   .navigation-open { display: flex; }
   .topbar-cta { margin-left: auto; margin-right: 20px; font-size: 8px; }
   .menu-toggle { display: block; padding: 5px; }
