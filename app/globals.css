@@ -1813,3 +1813,20 @@ body { border-top:0 !important; }
   transition:none !important;
   transform:none !important;
 }
+
+
+/* Small final tuning requested: nudge title further left and soften horror stills. */
+.sp-featured.hero-copy-aligned .sp-featured-copy {
+  left:clamp(18px,5.8vw,108px) !important;
+}
+.sp-featured.horror-preview .sp-featured-image,
+.sp-featured.horror-ui-corrupted .sp-featured-image {
+  filter:blur(2.4px) brightness(.66) saturate(.72) contrast(1.03) !important;
+  transform:scale(1.04) !important;
+}
+.sp-featured.horror-preview .sp-featured-shade,
+.sp-featured.horror-ui-corrupted .sp-featured-shade {
+  background:
+    linear-gradient(90deg,rgba(3,8,6,.34),rgba(3,8,6,.1) 55%,rgba(3,8,6,.25)),
+    linear-gradient(0deg,rgba(2,6,4,.4),rgba(4,8,6,.1) 58%,rgba(2,5,4,.16)) !important;
+}
