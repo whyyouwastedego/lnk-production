@@ -67,10 +67,6 @@ export default function Home() {
         </div>
 
         <article className="upcoming-game">
-          <div className="upcoming-game-top">
-            <span className="upcoming-tag"><i /> В РАЗРАБОТКЕ</span>
-            <span className="upcoming-index">02 / NEXT PROJECT</span>
-          </div>
           <div className="upcoming-game-content">
             <div>
               <p className="overline">СЛЕДУЮЩИЙ ПРОЕКТ LNK</p>
