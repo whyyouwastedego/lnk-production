@@ -898,3 +898,13 @@ body { border-top:0 !important; }
     height:40px !important;
   }
 }
+
+
+/* Open triangular arrowheads: no shaft and no middle bar */
+.sp-featured .hero-carousel-controls button svg {
+  fill:none !important;
+  stroke:currentColor !important;
+  stroke-width:1.8 !important;
+  stroke-linecap:round !important;
+  stroke-linejoin:round !important;
+}
