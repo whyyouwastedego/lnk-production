@@ -1491,3 +1491,156 @@ body { border-top:0 !important; }
     font-size:13px !important;
   }
 }
+
+
+/* Carousel: keep the approved title layout stable while images change. */
+.sp-featured.hero-copy-aligned .sp-featured-copy {
+  left:clamp(34px,10vw,190px) !important;
+  right:90px !important;
+  top:50% !important;
+  bottom:auto !important;
+  width:min(42%,680px) !important;
+  max-width:680px !important;
+  transform:translateY(-43%) !important;
+  text-align:left !important;
+}
+.sp-featured.hero-copy-aligned .featured-title-link { display:block !important; width:max-content !important; max-width:100% !important; }
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  width:max-content !important;
+  max-width:100% !important;
+  margin:0 !important;
+  font-size:clamp(54px,6.2vw,96px) !important;
+  line-height:.94 !important;
+  letter-spacing:-.055em !important;
+  text-align:left !important;
+}
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 span,
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 em { display:block !important; white-space:nowrap !important; }
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 em { margin-top:5px !important; font-size:1.04em !important; letter-spacing:-.055em !important; }
+.sp-featured.hero-copy-aligned .featured-description {
+  display:block !important;
+  max-width:390px !important;
+  margin:26px 0 0 !important;
+  color:#f1e8dd !important;
+  font-size:14px !important;
+  line-height:1.65 !important;
+  text-align:left !important;
+  text-shadow:0 2px 16px rgba(0,0,0,.65) !important;
+}
+/* Editorial framing: large, quiet chevrons at the outer edges. */
+.sp-featured .hero-carousel-controls {
+  position:absolute !important;
+  z-index:6 !important;
+  inset:50% 0 auto !important;
+  width:100% !important;
+  padding:0 clamp(20px,3.2vw,58px) !important;
+  transform:translateY(-50%) !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:0 !important;
+  pointer-events:none !important;
+}
+.sp-featured .hero-carousel-controls button {
+  width:54px !important;
+  height:76px !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  color:#f4eee7 !important;
+  opacity:.88 !important;
+  pointer-events:auto !important;
+  box-shadow:none !important;
+}
+.sp-featured .hero-carousel-controls button:not(:disabled):hover {
+  background:transparent !important;
+  border:0 !important;
+  transform:scale(1.12) !important;
+  opacity:1 !important;
+}
+.sp-featured .hero-carousel-controls button:disabled {
+  opacity:.28 !important;
+  cursor:default !important;
+}
+.sp-featured .hero-carousel-controls svg {
+  width:38px !important;
+  height:54px !important;
+  overflow:visible !important;
+}
+.sp-featured .hero-carousel-controls svg path {
+  fill:none !important;
+  stroke:currentColor !important;
+  stroke-width:1.55 !important;
+  stroke-linecap:square !important;
+  stroke-linejoin:miter !important;
+}
+/* Mockup-style segmented progress indicator. */
+.hero-slide-indicator {
+  position:absolute;
+  z-index:6;
+  left:50%;
+  bottom:30px;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+.hero-slide-indicator button {
+  appearance:none;
+  width:27px;
+  height:4px;
+  border:0;
+  border-radius:5px;
+  padding:0;
+  background:rgba(238,232,223,.36);
+  cursor:pointer;
+  transition:width .35s ease,background .35s ease,opacity .35s ease;
+}
+.hero-slide-indicator button.active {
+  width:31px;
+  background:#f0e7dc;
+  box-shadow:0 0 12px rgba(240,231,220,.2);
+}
+.hero-slide-indicator button:hover { background:rgba(240,231,220,.75); }
+.sp-featured.horror-preview .hero-slide-indicator button { background:rgba(184,198,181,.25); }
+.sp-featured.horror-preview .hero-slide-indicator button.active { background:#d5dfd1; }
+/* Add a finer, irregular foreground layer to the existing grass silhouette. */
+.sp-featured.horror-preview .sp-featured-shade::after {
+  content:"";
+  position:absolute;
+  z-index:2;
+  left:-3%;
+  right:-3%;
+  bottom:-2px;
+  height:35%;
+  pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1800 420' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop stop-color='%232c4930'/%3E%3Cstop offset='1' stop-color='%2307110a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='none' stroke='url(%23g)' stroke-linecap='round'%3E%3Cpath stroke-width='5' d='M8 420Q32 270 18 115M70 420Q88 290 132 190M155 420Q130 245 170 80M245 420Q255 300 225 160M330 420Q350 250 390 120M455 420Q430 300 470 205M560 420Q585 270 545 95M680 420Q655 300 710 145M790 420Q820 275 850 110M910 420Q875 280 930 170M1030 420Q1050 260 1085 95M1150 420Q1125 310 1170 185M1270 420Q1305 260 1330 105M1390 420Q1365 290 1410 170M1510 420Q1540 270 1575 100M1640 420Q1610 300 1665 175M1740 420Q1760 275 1790 130'/%3E%3Cpath stroke-width='2' opacity='.8' d='M0 420Q45 340 78 250M190 420Q220 350 280 280M370 420Q400 350 430 260M600 420Q620 340 665 265M840 420Q870 345 900 255M1080 420Q1110 340 1140 260M1320 420Q1350 345 1380 260M1560 420Q1590 350 1630 270M1720 420Q1750 345 1800 260'/%3E%3C/g%3E%3C/svg%3E");
+  background-position:bottom center;
+  background-size:100% 100%;
+  background-repeat:no-repeat;
+  opacity:.9;
+  filter:drop-shadow(0 -5px 10px rgba(0,0,0,.45));
+}
+@media(max-width:760px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:7% !important;
+    right:7% !important;
+    top:auto !important;
+    bottom:15% !important;
+    width:86% !important;
+    transform:none !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 { font-size:clamp(42px,10vw,66px) !important; }
+  .sp-featured.hero-copy-aligned .featured-description { max-width:290px !important; margin-top:18px !important; font-size:13px !important; }
+  .sp-featured .hero-carousel-controls { padding:0 8px !important; }
+  .sp-featured .hero-carousel-controls button { width:38px !important; height:58px !important; }
+  .sp-featured .hero-carousel-controls svg { width:28px !important; height:42px !important; }
+  .hero-slide-indicator { bottom:22px; gap:7px; }
+  .hero-slide-indicator button { width:17px; }
+  .hero-slide-indicator button.active { width:22px; }
+}
