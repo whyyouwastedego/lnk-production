@@ -1745,3 +1745,71 @@ body { border-top:0 !important; }
 @media(prefers-reduced-motion:reduce) {
   .sp-featured.horror-preview .sp-featured-shade::before { animation:none; }
 }
+
+
+/* Final requested correction: move the complete title block further left on EVERY slide. */
+.sp-featured.hero-copy-aligned .sp-featured-copy {
+  left:clamp(24px,7vw,132px) !important;
+  right:auto !important;
+  width:min(42vw,680px) !important;
+  max-width:680px !important;
+  text-align:left !important;
+}
+.sp-featured.hero-copy-aligned .sp-featured-copy h1,
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 span,
+.sp-featured.hero-copy-aligned .sp-featured-copy h1 em,
+.sp-featured.hero-copy-aligned .featured-description {
+  text-align:left !important;
+}
+@media(max-width:760px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:6% !important;
+    right:auto !important;
+    width:88% !important;
+  }
+}
+
+/* Arrows are completely static and have a generous, reliable hit area. */
+.sp-featured .hero-carousel-controls,
+.sp-featured .hero-carousel-controls *,
+.sp-featured .hero-carousel-controls *::before,
+.sp-featured .hero-carousel-controls *::after {
+  animation:none !important;
+  transition:none !important;
+}
+.sp-featured .hero-carousel-controls button,
+.sp-featured .hero-carousel-controls button:hover,
+.sp-featured .hero-carousel-controls button:active,
+.sp-featured .hero-carousel-controls button:focus,
+.sp-featured .hero-carousel-controls button:focus-visible {
+  width:72px !important;
+  height:96px !important;
+  min-width:72px !important;
+  min-height:96px !important;
+  padding:0 !important;
+  margin:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  filter:none !important;
+  transform:none !important;
+  opacity:.88 !important;
+  cursor:pointer !important;
+  pointer-events:auto !important;
+  outline:none !important;
+}
+.sp-featured .hero-carousel-controls button:hover {
+  opacity:1 !important;
+}
+.sp-featured .hero-carousel-controls button:disabled {
+  opacity:.28 !important;
+  cursor:default !important;
+  pointer-events:none !important;
+}
+.sp-featured .hero-carousel-controls svg,
+.sp-featured .hero-carousel-controls svg path {
+  animation:none !important;
+  transition:none !important;
+  transform:none !important;
+}
