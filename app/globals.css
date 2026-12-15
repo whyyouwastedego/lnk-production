@@ -908,3 +908,17 @@ body { border-top:0 !important; }
   stroke-linecap:round !important;
   stroke-linejoin:round !important;
 }
+
+
+/* Pure white, unfilled carousel chevrons */
+.sp-featured .hero-carousel-controls button {
+  color:#fff !important;
+  background:transparent !important;
+}
+.sp-featured .hero-carousel-controls button svg {
+  fill:none !important;
+  stroke:#fff !important;
+  stroke-width:2 !important;
+  stroke-linecap:round !important;
+  stroke-linejoin:round !important;
+}
