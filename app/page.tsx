@@ -13,15 +13,21 @@ export default function Home() {
           <span className="brand-mark">lnk<span>.</span></span>
           <span className="brand-caption">PRODUCTION</span>
         </a>
-        <nav className={menuOpen ? "navigation navigation-open" : "navigation"}>
-          <a href="#games" onClick={() => setMenuOpen(false)}>ИГРЫ</a>
-          <a href="#studio" onClick={() => setMenuOpen(false)}>СТУДИЯ</a>
-          <a href="mailto:hello@lnkproduction.com" onClick={() => setMenuOpen(false)}>КОНТАКТЫ</a>
-        </nav>
-        <a className="topbar-cta" href="#games">НАШИ ПРОЕКТЫ <ArrowUpRight size={14} /></a>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Открыть меню">
-          {menuOpen ? <X /> : <Menu />}
+        <button
+          className={menuOpen ? "menu-toggle menu-toggle-open" : "menu-toggle"}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? "Закрыть меню" : "Открыть меню"}
+          aria-expanded={menuOpen}
+        >
+          <span />
+          <span />
+          <span />
         </button>
+        <nav className={menuOpen ? "site-menu site-menu-open" : "site-menu"} aria-hidden={!menuOpen}>
+          <a href="#games" onClick={() => setMenuOpen(false)}>ИГРЫ <ArrowUpRight size={18} /></a>
+          <a href="#studio" onClick={() => setMenuOpen(false)}>СТУДИЯ <ArrowUpRight size={18} /></a>
+          <a href="mailto:hello@lnkproduction.com" onClick={() => setMenuOpen(false)}>КОНТАКТЫ <ArrowUpRight size={18} /></a>
+        </nav>
       </header>
 
       <section className="sp-featured" aria-labelledby="featured-title">
