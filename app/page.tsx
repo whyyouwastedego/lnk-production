@@ -5,13 +5,25 @@ import { useState } from "react";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const heroImages = ["/images/last-day-summer-still.webp"];
+  const oldGameImages = [
+    "/images/last-day-summer-still.webp",
+    "/images/Аниме на закате_ трое на крыше гаражей.png",
+    "/images/Аниме-портрет на фоне гаражей на закате.png",
+    "/images/Двое друзей на закатном берегу озера.png",
+    "/images/Тихий разговор на лестнице.png",
+  ];
+  const newGameImages = [
+    "/images/У озера в туманном лесу.png",
+    "/images/Мрачный дом в лунном лесу.png",
+  ];
+  const heroImages = [...oldGameImages, ...newGameImages];
   const [heroIndex, setHeroIndex] = useState(0);
-  const showPrevious = () => setHeroIndex((current) => (current - 1 + heroImages.length) % heroImages.length);
+  const showPrevious = () => setHeroIndex((current) => Math.max(0, current - 1));
   const showNext = () => setHeroIndex((current) => (current + 1) % heroImages.length);
+  const isHorrorSlide = heroIndex >= oldGameImages.length;
 
   return (
-    <main className="studio-home">
+    <main className={isHorrorSlide ? "studio-home horror-preview-active" : "studio-home"}>
       <header className="topbar">
         <a className="brand" href="/" aria-label="LNK Production home">
           <span className="brand-mark">lnk<span>.</span></span>
@@ -34,19 +46,20 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className="sp-featured" aria-labelledby="featured-title">
+      <section className={isHorrorSlide ? "sp-featured horror-preview" : "sp-featured"} aria-labelledby="featured-title">
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
-          <button type="button" onClick={showPrevious} disabled={heroImages.length < 2} aria-label="Предыдущее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 6.5 12l9 7.5" /></svg></button>
-          <button type="button" onClick={showNext} disabled={heroImages.length < 2} aria-label="Следующее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 4.5 9 7.5-9 7.5" /></svg></button>
+          <button type="button" onClick={showPrevious} disabled={heroIndex === 0} aria-label="Предыдущее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 6.5 12l9 7.5" /></svg></button>
+          <button type="button" onClick={showNext} aria-label="Следующее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 4.5 9 7.5-9 7.5" /></svg></button>
         </div>
+        {isHorrorSlide && <div className="horror-coming-soon">СКОРО</div>}
         <div className="sp-featured-copy">
           <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title">Последний<br /><em>день лета</em></h1></a>
         </div>
       </section>
 
-      <section className="sp-studio-intro" id="studio">
+      <section className={isHorrorSlide ? "sp-studio-intro horror-corrupted" : "sp-studio-intro"} id="studio">
         <div className="sp-intro-grid">
           <h2>Создаём игры,<br />в которых <em>живут истории.</em></h2>
           <div className="sp-intro-copy">
@@ -56,13 +69,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sp-manifesto">
+      <section className={isHorrorSlide ? "sp-manifesto horror-corrupted" : "sp-manifesto"}>
         <p className="sp-eyebrow">НАШ ПОДХОД</p>
         <h2>Мы любим создавать<br /><em>новые миры.</em></h2>
         <p>От первой идеи до последнего кадра — внимание к деталям, атмосфере и самому главному: истории, которую мы хотим рассказать.</p>
       </section>
 
-      <section className="sp-games" id="games">
+      <section className={isHorrorSlide ? "sp-games horror-corrupted" : "sp-games"} id="games">
         <div className="sp-games-heading">
           <div><h2>Наши <em>игры</em></h2></div>
           <span>МИРЫ, КОТОРЫЕ МЫ СОЗДАЁМ</span>

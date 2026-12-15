@@ -22,7 +22,7 @@ export default function LastDayOfSummerPage() {
       </header>
 
       <section className="title-game-hero">
-        <video className="title-game-video" autoPlay muted loop playsInline controls preload="metadata">
+        <video className="title-game-video" muted loop playsInline controls preload="none" poster="/images/last-day-summer-hover.webp">
           <source src="/images/InHouse.mp4" type="video/mp4" />
         </video>
         <div className="title-game-video-shade" />
