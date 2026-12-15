@@ -28,8 +28,13 @@ button { font: inherit; }
 
 .hero { min-height: min(790px, calc(100svh - 82px)); height: 720px; max-height: 850px; position: relative; overflow: hidden; background: #30251f; isolation: isolate; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { z-index: -2; background-image: url('/images/last-day-summer-still.webp'); background-size: cover; background-position: center 48%; transform: scale(1.005); transition: background-image .45s ease, transform 1.2s cubic-bezier(.2,.7,.2,1); }
-.hero:hover .hero-image { background-image: url('/images/last-day-summer.gif'); transform: scale(1.035); }
+.hero-image { z-index: -2; transform: scale(1.005); transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.hero-still, .hero-motion { position: absolute; inset: 0; background-size: cover; background-position: center 48%; transition: opacity .55s ease; }
+.hero-still { background-image: url('/images/last-day-summer-still.jpg'); opacity: 1; }
+.hero-motion { background-image: url('/images/last-day-summer.gif'); opacity: 0; }
+.hero:hover .hero-image { transform: scale(1.035); }
+.hero:hover .hero-motion { opacity: 1; }
+.hero:hover .hero-still { opacity: 0; }
 .hero-shade { z-index: -1; background: linear-gradient(90deg, rgba(17,14,13,.78) 0%, rgba(17,14,13,.48) 37%, rgba(17,14,13,.08) 75%), linear-gradient(0deg, rgba(17,14,13,.62) 0%, transparent 34%, rgba(17,14,13,.13) 100%); pointer-events: none; }
 .hero-topline, .hero-bottom { position: absolute; left: 6.1%; right: 6.1%; display: flex; justify-content: space-between; align-items: center; font-size: 9px; letter-spacing: 2px; color: rgba(255,244,232,.8); }
 .hero-topline { top: 32px; }
