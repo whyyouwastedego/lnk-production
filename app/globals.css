@@ -1989,3 +1989,41 @@ body { border-top:0 !important; }
     margin-right:auto !important;
   }
 }
+
+
+/* Desktop carousel copy follows the centered, slightly-lowered mobile composition. */
+@media(min-width:761px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:50% !important;
+    right:auto !important;
+    top:55% !important;
+    bottom:auto !important;
+    width:min(760px,72vw) !important;
+    max-width:760px !important;
+    padding:0 24px !important;
+    transform:translate(-50%,-35%) !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-title-link {
+    display:block !important;
+    width:100% !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1,
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 span,
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 em,
+  .sp-featured.hero-copy-aligned .featured-description {
+    width:100% !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy::before,
+  .sp-featured.hero-copy-aligned .sp-featured-copy::after {
+    margin-left:auto !important;
+    margin-right:auto !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-description {
+    max-width:560px !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+  }
+}
