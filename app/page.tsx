@@ -66,17 +66,17 @@ export default function Home() {
           <div><span>СТАТУС</span><strong>Издано</strong></div>
         </div>
 
-        <article className="upcoming-game">
+        <a className="upcoming-game upcoming-game-link" href="/games/after-the-outbreak" aria-label="Подробнее о новой игре LNK Production">
           <div className="upcoming-game-content">
             <div>
               <p className="overline">СКОРО</p>
-              <a href="/games/after-the-outbreak"><h3>Когда мир<br />затихает <em>навсегда.</em></h3></a>
+              <h3>Когда мир<br />затихает <em>навсегда.</em></h3>
             </div>
             <div className="upcoming-copy">
               <p>Сюжетный survival horror в мире, пережившем вспышку неизвестной инфекции. Заброшенные места, постоянная опасность и история о людях, которым приходится бороться за жизнь.</p>
             </div>
           </div>
-        </article>
+        </a>
       </section>
 
       <section className="studio-strip" id="studio">
