@@ -1,10 +1,14 @@
 "use client";
 
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { useState } from "react";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const heroImages = ["/images/last-day-summer-still.webp"];
+  const [heroIndex, setHeroIndex] = useState(0);
+  const showPrevious = () => setHeroIndex((current) => (current - 1 + heroImages.length) % heroImages.length);
+  const showNext = () => setHeroIndex((current) => (current + 1) % heroImages.length);
 
   return (
     <main className="studio-home">
@@ -31,8 +35,13 @@ export default function Home() {
       </header>
 
       <section className="sp-featured" aria-labelledby="featured-title">
-        <div className="sp-featured-image" />
+        <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
+        <div className="hero-carousel-controls" aria-label="Переключение изображений">
+          <button type="button" onClick={showPrevious} disabled={heroImages.length < 2} aria-label="Предыдущее изображение"><ArrowLeft size={22} /></button>
+          <span>{String(heroIndex + 1).padStart(2, "0")} <i>/</i> {String(heroImages.length).padStart(2, "0")}</span>
+          <button type="button" onClick={showNext} disabled={heroImages.length < 2} aria-label="Следующее изображение"><ArrowRight size={22} /></button>
+        </div>
         <div className="sp-featured-copy">
           <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title">Последний<br /><em>день лета</em></h1></a>
         </div>
