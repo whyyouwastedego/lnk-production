@@ -24,7 +24,7 @@ export default function Home() {
 
   return (
     <main className={isHorrorSlide ? "studio-home horror-preview-active" : "studio-home"}>
-      <header className="topbar">
+      <header className={isHorrorSlide ? "topbar horror-ui-corrupted" : "topbar"}>
         <a className="brand" href="/" aria-label="LNK Production home">
           <span className="brand-mark">lnk<span>.</span></span>
           <span className="brand-caption">PRODUCTION</span>
@@ -46,7 +46,7 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className={isHorrorSlide ? "sp-featured horror-preview" : "sp-featured"} aria-labelledby="featured-title">
+      <section className={isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"} aria-labelledby="featured-title">
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
