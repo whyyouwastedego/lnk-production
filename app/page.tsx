@@ -38,8 +38,8 @@ export default function Home() {
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
-          <button type="button" onClick={showPrevious} disabled={heroImages.length < 2} aria-label="Предыдущее изображение"><ArrowLeft size={22} /></button>
-          <button type="button" onClick={showNext} disabled={heroImages.length < 2} aria-label="Следующее изображение"><ArrowRight size={22} /></button>
+          <button type="button" onClick={showPrevious} disabled={heroImages.length < 2} aria-label="Предыдущее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 6.5 12l9 7.5" /></svg></button>
+          <button type="button" onClick={showNext} disabled={heroImages.length < 2} aria-label="Следующее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 4.5 9 7.5-9 7.5" /></svg></button>
         </div>
         <div className="sp-featured-copy">
           <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title">Последний<br /><em>день лета</em></h1></a>
