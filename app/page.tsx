@@ -47,7 +47,7 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className={`${isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"} hero-copy-aligned${heroIndex === 0 ? " hero-opening" : ""}`} aria-labelledby="featured-title">
+      <section className={`${isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"} hero-copy-aligned`} aria-labelledby="featured-title">
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
