@@ -65,6 +65,23 @@ export default function Home() {
           <div><span>СТУДИЯ</span><strong>LNK Production</strong></div>
           <div><span>СТАТУС</span><strong>Издано</strong></div>
         </div>
+
+        <article className="upcoming-game">
+          <div className="upcoming-game-top">
+            <span className="upcoming-tag"><i /> В РАЗРАБОТКЕ</span>
+            <span className="upcoming-index">02 / NEXT PROJECT</span>
+          </div>
+          <div className="upcoming-game-content">
+            <div>
+              <p className="overline">СЛЕДУЮЩИЙ ПРОЕКТ LNK</p>
+              <h3>Когда мир<br />затихает <em>навсегда.</em></h3>
+            </div>
+            <div className="upcoming-copy">
+              <p>Сюжетный survival horror в мире, пережившем вспышку неизвестной инфекции. Заброшенные места, постоянная опасность и история о людях, которым приходится бороться за жизнь.</p>
+              <span className="upcoming-status">НАЗВАНИЕ И ДЕТАЛИ ПРОЕКТА СКОРО</span>
+            </div>
+          </div>
+        </article>
       </section>
 
       <section className="studio-strip" id="studio">
