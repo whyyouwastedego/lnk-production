@@ -1359,3 +1359,52 @@ body { border-top:0 !important; }
   .sp-featured.horror-preview::before { height:38% !important; }
   .sp-featured .horror-coming-soon { max-width:calc(100% - 36px) !important; }
 }
+
+
+/* Horror transition also affects the hero and top dashboard, while controls remain usable. */
+.sp-featured.horror-ui-corrupted .sp-featured-image {
+  filter:brightness(.34) saturate(.48) contrast(1.16) !important;
+  transition:filter 1.4s ease;
+}
+.sp-featured.horror-ui-corrupted .sp-featured-shade {
+  background:
+    linear-gradient(90deg,rgba(2,8,5,.62),rgba(2,8,5,.16) 58%,rgba(2,8,5,.38)),
+    linear-gradient(0deg,rgba(3,10,6,.58),transparent 58%) !important;
+}
+.sp-featured.horror-ui-corrupted .sp-featured-copy h1,
+.sp-featured.horror-ui-corrupted .horror-coming-soon {
+  text-shadow:2px 0 rgba(112,164,128,.5),-2px 0 rgba(155,88,88,.38),0 0 24px rgba(0,0,0,.9);
+  animation:text-corruption 3.4s steps(2,end) infinite;
+}
+.topbar.horror-ui-corrupted {
+  background:linear-gradient(180deg,rgba(2,8,5,.72),rgba(2,8,5,.12)) !important;
+  border-color:rgba(120,151,126,.18) !important;
+  box-shadow:0 1px 0 rgba(132,165,137,.12);
+  animation:dashboard-horror-flicker 5.2s steps(2,end) infinite;
+}
+.topbar.horror-ui-corrupted .brand,
+.topbar.horror-ui-corrupted .brand-caption,
+.topbar.horror-ui-corrupted .menu-toggle {
+  filter:drop-shadow(2px 0 rgba(112,164,128,.36)) drop-shadow(-2px 0 rgba(155,88,88,.28));
+  animation:text-corruption 4.1s steps(2,end) infinite;
+}
+.topbar.horror-ui-corrupted .menu-toggle,
+.topbar.horror-ui-corrupted .brand {
+  pointer-events:auto !important;
+}
+.topbar.horror-ui-corrupted .menu-toggle span {
+  background:#d8dfd3 !important;
+}
+@keyframes dashboard-horror-flicker {
+  0%,91%,100% { opacity:1; filter:none; }
+  92% { opacity:.84; filter:contrast(1.35); }
+  94% { opacity:1; }
+  96% { filter:brightness(.78); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .topbar.horror-ui-corrupted,
+  .topbar.horror-ui-corrupted *,
+  .sp-featured.horror-ui-corrupted .sp-featured-copy h1 {
+    animation:none !important;
+  }
+}
