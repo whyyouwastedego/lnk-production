@@ -922,3 +922,81 @@ body { border-top:0 !important; }
   stroke-linecap:round !important;
   stroke-linejoin:round !important;
 }
+
+
+/* Restore the original navigation bar on individual game pages only.
+   Homepage header remains controlled by .studio-home styles. */
+.game-page > .topbar {
+  position:relative !important;
+  inset:auto !important;
+  z-index:10 !important;
+  width:100% !important;
+  height:82px !important;
+  padding:0 6.1% !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  background:var(--bg) !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.game-page > .topbar .brand { position:static !important; }
+.game-page > .topbar .navigation {
+  position:absolute !important;
+  left:50% !important;
+  top:50% !important;
+  transform:translate(-50%,-50%) !important;
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:center !important;
+  gap:42px !important;
+  padding:0 !important;
+  margin:0 !important;
+  background:transparent !important;
+}
+.game-page > .topbar .topbar-cta {
+  display:flex !important;
+  margin:0 !important;
+  margin-left:auto !important;
+}
+.game-page > .topbar .menu-toggle {
+  display:none !important;
+}
+@media(max-width:760px) {
+  .game-page > .topbar {
+    height:72px !important;
+    padding:0 6% !important;
+  }
+  .game-page > .topbar .navigation {
+    display:none !important;
+    position:absolute !important;
+    top:72px !important;
+    left:0 !important;
+    right:0 !important;
+    transform:none !important;
+    margin:0 !important;
+    padding:28px 6% !important;
+    background:#211d1a !important;
+    flex-direction:column !important;
+    align-items:flex-start !important;
+    gap:24px !important;
+  }
+  .game-page > .topbar .navigation.navigation-open {
+    display:flex !important;
+  }
+  .game-page > .topbar .topbar-cta {
+    margin-left:auto !important;
+    margin-right:14px !important;
+    font-size:8px !important;
+  }
+  .game-page > .topbar .menu-toggle {
+    display:block !important;
+    width:auto !important;
+    height:auto !important;
+    padding:5px !important;
+    border:0 !important;
+    background:transparent !important;
+    color:var(--cream) !important;
+    font-size:20px !important;
+  }
+}
