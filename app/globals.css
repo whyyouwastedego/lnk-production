@@ -1955,3 +1955,37 @@ body { border-top:0 !important; }
     max-width:235px !important;
   }
 }
+
+/* Mobile hero typography: center the entire text group on every carousel image. */
+@media(max-width:760px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    max-width:none !important;
+    padding-left:12% !important;
+    padding-right:12% !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy::before,
+  .sp-featured.hero-copy-aligned .sp-featured-copy::after {
+    margin-left:auto !important;
+    margin-right:auto !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-title-link {
+    display:block !important;
+    width:100% !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1,
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 span,
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 em,
+  .sp-featured.hero-copy-aligned .featured-description {
+    width:100% !important;
+    text-align:center !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-description {
+    margin-left:auto !important;
+    margin-right:auto !important;
+  }
+}
