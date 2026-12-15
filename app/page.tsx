@@ -66,7 +66,7 @@ export default function Home() {
         <div className="game-meta">
           <div><span>ПРОЕКТ</span><strong>Последний день лета</strong></div>
           <div><span>СТУДИЯ</span><strong>LNK Production</strong></div>
-          <div><span>СТАТУС</span><strong>Скоро</strong></div>
+          <div><span>СТАТУС</span><strong>Издано</strong></div>
         </div>
       </section>
 
