@@ -37,7 +37,7 @@ export default function Home() {
           <div className="eyebrow"><span className="eyebrow-line" /></div>
           <h1>Последний<br /><em>день лета</em></h1>
           <p className="hero-description">Некоторые моменты хочется прожить ещё раз.</p>
-          <a className="discover-link" href="#game-info">
+          <a className="discover-link" href="/games/last-day-of-summer">
             <span>ОТКРЫТЬ ИГРУ</span><span className="discover-icon"><ArrowUpRight size={18} /></span>
           </a>
         </div>
@@ -57,7 +57,7 @@ export default function Home() {
           <div className="intro-copy">
             <p>«Последний день лета»</p>
             <p>Один вечер. Тёплый свет уходящего солнца. Разговоры, которые хочется запомнить. Знакомство с миром нашей игры начинается здесь.</p>
-            <a href="mailto:hello@lnkproduction.com" className="text-link">СЛЕДИТЬ ЗА ПРОЕКТОМ <ArrowUpRight size={16} /></a>
+            <a href="/games/last-day-of-summer" className="text-link">ПОДРОБНЕЕ ОБ ИГРЕ <ArrowUpRight size={16} /></a>
           </div>
         </div>
         <div className="game-meta">
@@ -70,7 +70,7 @@ export default function Home() {
           <div className="upcoming-game-content">
             <div>
               <p className="overline">СКОРО</p>
-              <h3>Когда мир<br />затихает <em>навсегда.</em></h3>
+              <a href="/games/after-the-outbreak"><h3>Когда мир<br />затихает <em>навсегда.</em></h3></a>
             </div>
             <div className="upcoming-copy">
               <p>Сюжетный survival horror в мире, пережившем вспышку неизвестной инфекции. Заброшенные места, постоянная опасность и история о людях, которым приходится бороться за жизнь.</p>
