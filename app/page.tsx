@@ -50,7 +50,7 @@ export default function Home() {
         </div>
 
         <div className="hero-content">
-          <div className="eyebrow"><span className="eyebrow-line" /> ПРЕДСТАВЛЯЕМ НАШУ ИГРУ</div>
+          <div className="eyebrow"><span className="eyebrow-line" /></div>
           <h1>Последний<br /><em>день лета</em></h1>
           <p className="hero-description">Некоторые моменты хочется прожить ещё раз.</p>
           <a className="discover-link" href="#game-info">
@@ -59,10 +59,8 @@ export default function Home() {
         </div>
 
         <div className="hero-bottom">
-          <span className="scroll-cue"><ArrowDown size={14} /> ПРОКРУТИТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ</span>
-          <span className="hero-index">01 <i>/</i> 01</span>
+          
         </div>
-        <div className="hover-hint"><span /> НАВЕДИТЕ, ЧТОБЫ ОЖИВИТЬ МОМЕНТ</div>
       </section>
 
       <section className="game-intro" id="game-info">
