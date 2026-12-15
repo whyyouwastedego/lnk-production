@@ -27,7 +27,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="games">
-        <div className="hero-image" role="img" aria-label="Трое друзей встречают закат у озера"><div className="hero-still" /><video className="hero-motion" muted loop playsInline preload="metadata" aria-hidden="true"><source src="/images/InHouse.mp4" type="video/mp4" /></video></div>
+        <div className="hero-image" role="img" aria-label="Трое друзей встречают закат у озера"><div className="hero-still" /><video className="hero-motion" autoPlay muted loop playsInline preload="auto" aria-hidden="true"><source src="/images/InHouse.mp4" type="video/mp4" /></video></div>
         <div className="hero-shade" />
         <div className="hero-topline">
           <span>ИГРЫ, СОЗДАННЫЕ С ЧУВСТВОМ</span>
