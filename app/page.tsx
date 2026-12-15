@@ -47,12 +47,15 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className={`${isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"}${heroIndex === 0 ? " hero-opening" : ""}`} aria-labelledby="featured-title">
+      <section className={`${isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"} hero-copy-aligned${heroIndex === 0 ? " hero-opening" : ""}`} aria-labelledby="featured-title">
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
           <button type="button" onClick={showPrevious} disabled={heroIndex === 0} aria-label="Предыдущее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 6.5 12l9 7.5" /></svg></button>
           <button type="button" onClick={showNext} aria-label="Следующее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 4.5 9 7.5-9 7.5" /></svg></button>
+        </div>
+        <div className="hero-slide-indicator" role="group" aria-label="Выбор фотографии">
+          {heroImages.map((image, index) => <button key={image} type="button" className={index === heroIndex ? "active" : ""} onClick={() => setHeroIndex(index)} aria-label={`Фотография ${index + 1} из ${heroImages.length}`} aria-current={index === heroIndex ? "true" : undefined} />)}
         </div>
         {isHorrorSlide && <div className="horror-coming-soon">СКОРО</div>}
         <div className="sp-featured-copy">
