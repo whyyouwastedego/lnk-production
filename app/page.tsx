@@ -27,14 +27,11 @@ export default function Home() {
       <section className="sp-featured" aria-labelledby="featured-title">
         <div className="sp-featured-image" />
         <div className="sp-featured-shade" />
-        <div className="sp-featured-kicker"><span>НОВАЯ ИСТОРИЯ LNK PRODUCTION</span><span>01 — 02</span></div>
         <div className="sp-featured-copy">
-          <p className="sp-eyebrow">НАША ПОСЛЕДНЯЯ ИГРА</p>
           <h1 id="featured-title">Последний<br /><em>день лета</em></h1>
           <p>Некоторые моменты хочется прожить ещё раз.</p>
           <a className="sp-button" href="/games/last-day-of-summer">ОТКРЫТЬ ИГРУ <ArrowUpRight size={17} /></a>
         </div>
-        <div className="sp-featured-bottom"><span>ВИЗУАЛЬНАЯ НОВЕЛЛА</span><span>ИЗДАНО</span></div>
       </section>
 
       <section className="sp-studio-intro" id="studio">
