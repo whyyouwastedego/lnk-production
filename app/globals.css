@@ -401,3 +401,103 @@ h2 em { color: #d9a17c; }
   }
   .sp-button { padding: 13px 15px; }
 }
+
+/* Final hero composition: full-bleed image, centered title and clean navigation */
+.studio-home { width:100%; max-width:none; margin:0; overflow-x:hidden; }
+.sp-featured {
+  width:100vw;
+  max-width:none;
+  height: min(820px, calc(100svh - 82px));
+  min-height:640px;
+  max-height:900px;
+  margin:0;
+  position:relative;
+  overflow:hidden;
+}
+.sp-featured-image {
+  inset:0;
+  background-size:cover;
+  background-position:center center;
+}
+.sp-featured-shade {
+  background:linear-gradient(0deg,rgba(12,10,9,.48),rgba(12,10,9,.10) 45%,rgba(12,10,9,.12));
+}
+.sp-featured-copy {
+  position:absolute;
+  top:50%;
+  left:50%;
+  right:auto;
+  bottom:auto;
+  transform:translate(-50%,-50%);
+  width:min(90%,900px);
+  max-width:900px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.sp-featured-copy h1 {
+  margin:0 0 20px;
+  font-size:clamp(54px,6.1vw,88px);
+  line-height:.94;
+  letter-spacing:-3.8px;
+  text-shadow:0 2px 24px rgba(0,0,0,.18);
+}
+.sp-featured-copy > p:not(.sp-eyebrow) {
+  margin:0 0 28px;
+  font-size:14px;
+  color:#f1e8dd;
+  text-shadow:0 1px 12px rgba(0,0,0,.6);
+}
+.sp-button {
+  position:static;
+  display:inline-flex;
+  width:auto;
+  height:auto;
+  padding:14px 19px;
+  border:1px solid rgba(241,232,221,.8);
+  border-radius:0;
+  font-size:9px;
+  letter-spacing:1.8px;
+  gap:18px;
+}
+.sp-featured-kicker,.sp-featured-bottom { display:none !important; }
+.topbar {
+  width:100%;
+  height:82px;
+  padding:0 6.1%;
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+}
+.navigation { position:static; transform:none; justify-self:center; }
+.topbar-cta { justify-self:end; }
+@media(max-width:760px) {
+  .sp-featured {
+    width:100%;
+    height:calc(88svh - 70px);
+    min-height:560px;
+  }
+  .sp-featured-image { background-position:35% center; }
+  .sp-featured-copy {
+    top:50%;
+    left:50%;
+    width:88%;
+    transform:translate(-50%,-50%);
+  }
+  .sp-featured-copy h1 {
+    font-size:clamp(46px,10.5vw,68px);
+    line-height:.98;
+    letter-spacing:-2.5px;
+  }
+  .sp-featured-copy > p:not(.sp-eyebrow) {
+    max-width:280px;
+    font-size:13px;
+    line-height:1.6;
+  }
+  .topbar {
+    display:flex;
+    padding:0 6%;
+  }
+  .navigation { position:absolute; }
+}
