@@ -64,7 +64,7 @@ export default function Home() {
       </section>
 
       <section className="game-intro" id="game-info">
-        <div className="section-label"><span>01</span> / НАШИ ИГРЫ</div>
+        <div className="section-label">/ НАШИ ИГРЫ</div>
         <div className="intro-grid">
           <div>
             <p className="overline">LNK PRODUCTION PRESENTS</p>
