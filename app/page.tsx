@@ -6,6 +6,7 @@ import { useState } from "react";
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const oldGameImages = [
+    "/images/самая первая на главном.png",
     "/images/last-day-summer-still.webp",
     "/images/Аниме на закате_ трое на крыше гаражей.png",
     "/images/Аниме-портрет на фоне гаражей на закате.png",
@@ -46,7 +47,7 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className={isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"} aria-labelledby="featured-title">
+      <section className={`${isHorrorSlide ? "sp-featured horror-preview horror-ui-corrupted" : "sp-featured"}${heroIndex === 0 ? " hero-opening" : ""}`} aria-labelledby="featured-title">
         <div className="sp-featured-image" key={heroImages[heroIndex]} style={{ backgroundImage: `url("${heroImages[heroIndex]}")` }} />
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
@@ -55,7 +56,8 @@ export default function Home() {
         </div>
         {isHorrorSlide && <div className="horror-coming-soon">СКОРО</div>}
         <div className="sp-featured-copy">
-          <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title">Последний<br /><em>день лета</em></h1></a>
+          <a className="featured-title-link" href="/games/last-day-of-summer" aria-label="Подробнее об игре «Последний день лета»"><h1 id="featured-title"><span>Последний</span><em>день лета</em></h1></a>
+          <p className="featured-description">Некоторые моменты хочется прожить ещё раз.</p>
         </div>
       </section>
 
