@@ -4,6 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "LNK Production — Последний день лета",
   description: "LNK Production — игры, в которые хочется возвращаться.",
+  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   metadataBase: new URL("https://lnk-production.vercel.app")
 };
 
