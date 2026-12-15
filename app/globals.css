@@ -1830,3 +1830,128 @@ body { border-top:0 !important; }
     linear-gradient(90deg,rgba(3,8,6,.34),rgba(3,8,6,.1) 55%,rgba(3,8,6,.25)),
     linear-gradient(0deg,rgba(2,6,4,.4),rgba(4,8,6,.1) 58%,rgba(2,5,4,.16)) !important;
 }
+
+
+/* Final art direction: bring the title closer to the left edge, toward the lamp in the still. */
+.sp-featured.hero-copy-aligned .sp-featured-copy {
+  left:clamp(16px,4.2vw,82px) !important;
+  right:clamp(76px,8vw,140px) !important;
+  width:min(43vw,700px) !important;
+}
+.sp-featured.hero-copy-aligned .sp-featured-copy::before {
+  content:"LNK PRODUCTION  /  ИЗДАНО";
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:0 0 17px 3px;
+  color:rgba(239,222,204,.76);
+  font-family:'DM Sans',Arial,sans-serif;
+  font-size:8px;
+  font-weight:500;
+  letter-spacing:2.4px;
+  line-height:1;
+}
+.sp-featured.hero-copy-aligned .sp-featured-copy::after {
+  content:"";
+  display:block;
+  width:38px;
+  height:1px;
+  margin:23px 0 0 3px;
+  background:linear-gradient(90deg,#d49a75,rgba(212,154,117,0));
+  opacity:.8;
+}
+
+/* Tablet and phone layout: keep the complete title readable and controls clear of the copy. */
+@media(max-width:1024px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:6% !important;
+    right:10% !important;
+    width:auto !important;
+    max-width:620px !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 {
+    font-size:clamp(50px,8.2vw,82px) !important;
+    letter-spacing:-.045em !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-description {
+    max-width:340px !important;
+    font-size:13px !important;
+  }
+}
+@media(max-width:760px) {
+  .sp-featured {
+    height:calc(100svh - 64px) !important;
+    min-height:560px !important;
+    max-height:none !important;
+  }
+  .sp-featured-image {
+    background-position:62% center !important;
+    transform:scale(1.015) !important;
+  }
+  .sp-featured-shade {
+    background:
+      linear-gradient(90deg,rgba(12,9,8,.68),rgba(12,9,8,.3) 56%,rgba(12,9,8,.08)),
+      linear-gradient(0deg,rgba(12,9,8,.72),rgba(12,9,8,.06) 72%) !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy {
+    left:7% !important;
+    right:13% !important;
+    top:auto !important;
+    bottom:clamp(86px,14vh,124px) !important;
+    width:auto !important;
+    max-width:none !important;
+    transform:none !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy::before {
+    margin:0 0 13px 2px;
+    font-size:7px;
+    letter-spacing:1.8px;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 {
+    font-size:clamp(43px,10.5vw,68px) !important;
+    line-height:.98 !important;
+    letter-spacing:-.045em !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 span,
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 em {
+    white-space:normal !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-description {
+    max-width:270px !important;
+    margin-top:16px !important;
+    font-size:12px !important;
+    line-height:1.55 !important;
+  }
+  .sp-featured.hero-copy-aligned .sp-featured-copy::after {
+    margin-top:17px;
+    width:30px;
+  }
+  .sp-featured .hero-carousel-controls {
+    inset:50% 0 auto !important;
+    padding:0 5px !important;
+  }
+  .sp-featured .hero-carousel-controls button {
+    width:42px !important;
+    min-width:42px !important;
+    height:64px !important;
+    min-height:64px !important;
+  }
+  .sp-featured .hero-carousel-controls svg {
+    width:25px !important;
+    height:38px !important;
+  }
+  .hero-slide-indicator {
+    bottom:25px !important;
+    gap:7px !important;
+  }
+  .hero-slide-indicator button { width:15px !important; }
+  .hero-slide-indicator button.active { width:24px !important; }
+}
+@media(max-width:380px) {
+  .sp-featured.hero-copy-aligned .sp-featured-copy h1 {
+    font-size:42px !important;
+  }
+  .sp-featured.hero-copy-aligned .featured-description {
+    max-width:235px !important;
+  }
+}
