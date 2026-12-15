@@ -39,7 +39,6 @@ export default function Home() {
       </section>
 
       <section className="sp-studio-intro" id="studio">
-        <div className="sp-section-number">LNK PRODUCTION <span> / СТУДИЯ</span></div>
         <div className="sp-intro-grid">
           <h2>Создаём игры,<br />в которых <em>живут истории.</em></h2>
           <div className="sp-intro-copy">
@@ -57,7 +56,7 @@ export default function Home() {
 
       <section className="sp-games" id="games">
         <div className="sp-games-heading">
-          <div><p className="sp-eyebrow">LNK PRODUCTION</p><h2>Наши <em>игры</em></h2></div>
+          <div><h2>Наши <em>игры</em></h2></div>
           <span>МИРЫ, КОТОРЫЕ МЫ СОЗДАЁМ</span>
         </div>
         <div className="sp-game-grid">
