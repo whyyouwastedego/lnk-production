@@ -60,7 +60,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sp-studio-intro" id="studio">
+      <section className={isHorrorSlide ? "sp-studio-intro horror-corrupted" : "sp-studio-intro"} id="studio">
         <div className="sp-intro-grid">
           <h2>Создаём игры,<br />в которых <em>живут истории.</em></h2>
           <div className="sp-intro-copy">
@@ -70,13 +70,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sp-manifesto">
+      <section className={isHorrorSlide ? "sp-manifesto horror-corrupted" : "sp-manifesto"}>
         <p className="sp-eyebrow">НАШ ПОДХОД</p>
         <h2>Мы любим создавать<br /><em>новые миры.</em></h2>
         <p>От первой идеи до последнего кадра — внимание к деталям, атмосфере и самому главному: истории, которую мы хотим рассказать.</p>
       </section>
 
-      <section className="sp-games" id="games">
+      <section className={isHorrorSlide ? "sp-games horror-corrupted" : "sp-games"} id="games">
         <div className="sp-games-heading">
           <div><h2>Наши <em>игры</em></h2></div>
           <span>МИРЫ, КОТОРЫЕ МЫ СОЗДАЁМ</span>
