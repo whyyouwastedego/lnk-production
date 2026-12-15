@@ -35,8 +35,6 @@ export default function Home() {
         <div className="sp-featured-shade" />
         <div className="sp-featured-copy">
           <h1 id="featured-title">Последний<br /><em>день лета</em></h1>
-          <p>Некоторые моменты хочется прожить ещё раз.</p>
-          <a className="sp-button" href="/games/last-day-of-summer">ОТКРЫТЬ ИГРУ <ArrowUpRight size={17} /></a>
         </div>
       </section>
 
