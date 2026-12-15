@@ -39,7 +39,6 @@ export default function Home() {
         <div className="sp-featured-shade" />
         <div className="hero-carousel-controls" aria-label="Переключение изображений">
           <button type="button" onClick={showPrevious} disabled={heroImages.length < 2} aria-label="Предыдущее изображение"><ArrowLeft size={22} /></button>
-          <span>{String(heroIndex + 1).padStart(2, "0")} <i>/</i> {String(heroImages.length).padStart(2, "0")}</span>
           <button type="button" onClick={showNext} disabled={heroImages.length < 2} aria-label="Следующее изображение"><ArrowRight size={22} /></button>
         </div>
         <div className="sp-featured-copy">
