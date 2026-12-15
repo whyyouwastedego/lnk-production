@@ -664,3 +664,49 @@ body { border-top:0 !important; }
   .menu-toggle-open span:first-child { transform:translateY(9px) rotate(45deg); }
   .menu-toggle-open span:last-child { transform:translateY(-9px) rotate(-45deg); }
 }
+
+
+/* Refined featured game title */
+.featured-title-link {
+  display: inline-block;
+  color: #f5e8dc;
+  text-decoration: none;
+}
+.sp-featured-copy h1 {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  color: #f5e8dc;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(62px, 7.2vw, 104px);
+  font-weight: 500;
+  line-height: .88;
+  letter-spacing: -2.8px;
+  text-shadow: 0 3px 28px rgba(20, 12, 9, .42);
+}
+.sp-featured-copy h1 em {
+  display: block;
+  margin-top: 7px;
+  color: #e8b99e;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08em;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -3.8px;
+}
+.featured-title-link:hover h1 {
+  text-shadow: 0 4px 34px rgba(20, 12, 9, .62);
+}
+@media (max-width: 760px) {
+  .sp-featured-copy h1 {
+    font-size: clamp(48px, 11vw, 72px);
+    letter-spacing: -1.8px;
+    line-height: .94;
+  }
+  .sp-featured-copy h1 em {
+    margin-top: 5px;
+    letter-spacing: -2.2px;
+  }
+}
