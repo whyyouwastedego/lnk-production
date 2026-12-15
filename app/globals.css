@@ -1250,3 +1250,72 @@ body { border-top:0 !important; }
     letter-spacing:-1.8px !important;
   }
 }
+
+
+/* Final horror reveal: layered, natural grass growing over the still image. */
+.sp-featured.horror-preview {
+  --grass-dark:#07100a;
+}
+.sp-featured.horror-preview::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  left:-2%;
+  right:-2%;
+  bottom:-2px;
+  height:44%;
+  pointer-events:none;
+  transform-origin:bottom center;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 520'%3E%3Cg fill='%230b1b10'%3E%3Cpath d='M0 520Q24 300 48 110Q55 305 88 520Q92 280 140 70Q142 310 180 520Q210 340 226 155Q248 350 280 520Q305 270 350 90Q350 330 395 520Q420 310 460 180Q470 365 510 520Q535 260 590 55Q580 330 630 520Q660 330 700 130Q705 360 745 520Q770 260 820 80Q815 350 865 520Q900 310 935 155Q950 370 985 520Q1015 265 1060 70Q1055 350 1105 520Q1140 300 1180 145Q1190 370 1230 520Q1260 270 1310 80Q1305 360 1355 520Q1390 320 1430 150Q1440 370 1480 520Q1510 280 1560 100Q1550 360 1600 520Z'/%3E%3C/g%3E%3Cg fill='%23152b18' opacity='.92'%3E%3Cpath d='M0 520Q30 360 80 245Q65 400 125 520Q160 360 205 210Q190 420 250 520Q300 350 345 220Q330 420 400 520Q445 360 490 230Q470 430 545 520Q585 340 640 205Q625 420 700 520Q740 360 790 225Q775 420 850 520Q890 350 940 215Q925 420 1000 520Q1040 355 1090 225Q1075 430 1150 520Q1190 360 1240 220Q1225 430 1300 520Q1340 355 1390 225Q1375 430 1450 520Q1490 360 1540 225Q1525 430 1600 520Z'/%3E%3C/g%3E%3C/svg%3E") bottom center/100% 100% no-repeat,
+    linear-gradient(0deg,rgba(4,12,7,.98),rgba(4,12,7,.1) 76%,transparent);
+  filter:drop-shadow(0 -10px 18px rgba(0,0,0,.4));
+  mask-image:linear-gradient(to top,#000 0%,#000 82%,transparent 100%);
+}
+.sp-featured.horror-preview::after {
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 0% 100%,rgba(9,27,13,.75),transparent 40%),
+    radial-gradient(ellipse at 100% 100%,rgba(9,27,13,.75),transparent 40%);
+}
+@media(prefers-reduced-motion:no-preference) {
+  .sp-featured.horror-preview::before {
+    animation:horror-grass-overgrow 2.1s cubic-bezier(.16,.76,.25,1) both;
+  }
+}
+@keyframes horror-grass-overgrow {
+  0% { transform:scaleY(.02) translateY(28%); opacity:0; }
+  55% { opacity:1; }
+  100% { transform:scaleY(1) translateY(0); opacity:1; }
+}
+/* Match the restrained teaser treatment from the mockup. */
+.horror-coming-soon {
+  position:absolute !important;
+  z-index:3 !important;
+  left:50% !important;
+  top:50% !important;
+  transform:translate(-50%,-50%) !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:clamp(18px,3vw,48px) !important;
+  white-space:nowrap !important;
+  color:rgba(239,239,231,.9) !important;
+  font-family:'DM Sans',Arial,sans-serif !important;
+  font-size:clamp(19px,2.1vw,30px) !important;
+  font-weight:300 !important;
+  letter-spacing:.62em !important;
+  line-height:1 !important;
+  text-shadow:0 2px 22px rgba(0,0,0,.9) !important;
+}
+.horror-coming-soon::before,
+.horror-coming-soon::after {
+  content:"";
+  display:block;
+  width:clamp(44px,8vw,130px);
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(225,229,218,.42),transparent);
+}
