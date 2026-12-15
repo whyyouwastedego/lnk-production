@@ -13,7 +13,7 @@ npm run dev
 
 Place the supplied artwork in `public/images/`:
 
-- `last-day-summer-still.webp` — static image shown by default.
+- `last-day-summer-still.jpg` — static image shown by default.
 - `last-day-summer.gif` — animation shown on hover.
 
 The homepage currently presents **«Последний день лета»** as the studio's featured game.
