@@ -27,7 +27,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="games">
-        <div className="hero-image" role="img" aria-label="Трое друзей встречают закат у озера" />
+        <div className="hero-image" role="img" aria-label="Трое друзей встречают закат у озера"><div className="hero-still" /><div className="hero-motion" /></div>
         <div className="hero-shade" />
         <div className="hero-topline">
           <span>ИГРЫ, СОЗДАННЫЕ С ЧУВСТВОМ</span>
