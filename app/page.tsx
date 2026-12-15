@@ -1,10 +1,25 @@
 "use client";
 
 import { ArrowDown, ArrowUpRight, Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const heroVideo = useRef<HTMLVideoElement>(null);
+
+  const playHeroVideo = () => {
+    const video = heroVideo.current;
+    if (!video) return;
+    video.currentTime = 0;
+    void video.play().catch(() => {});
+  };
+
+  const stopHeroVideo = () => {
+    const video = heroVideo.current;
+    if (!video) return;
+    video.pause();
+    video.currentTime = 0;
+  };
 
   return (
     <main>
@@ -27,7 +42,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="games">
-        <div className="hero-image" role="img" aria-label="Трое друзей встречают закат у озера"><div className="hero-still" /><video className="hero-motion" autoPlay muted loop playsInline preload="auto" aria-hidden="true"><source src="/images/InHouse.mp4" type="video/mp4" /></video></div>
+        <div className="hero-image" onMouseEnter={playHeroVideo} onMouseLeave={stopHeroVideo} role="img" aria-label="Трое друзей встречают закат у озера"><div className="hero-still" /><video ref={heroVideo} className="hero-motion" muted loop playsInline preload="none" aria-hidden="true"><source src="/images/InHouse.mp4" type="video/mp4" /></video></div>
         <div className="hero-shade" />
         <div className="hero-topline">
           <span>ИГРЫ, СОЗДАННЫЕ С ЧУВСТВОМ</span>
