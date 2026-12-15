@@ -19,7 +19,7 @@ export default function Home() {
   ];
   const heroImages = [...oldGameImages, ...newGameImages];
   const [heroIndex, setHeroIndex] = useState(0);
-  const showPrevious = () => setHeroIndex((current) => (current - 1 + heroImages.length) % heroImages.length);
+  const showPrevious = () => setHeroIndex((current) => Math.max(0, current - 1));
   const showNext = () => setHeroIndex((current) => (current + 1) % heroImages.length);
   const isHorrorSlide = heroIndex >= oldGameImages.length;
 
