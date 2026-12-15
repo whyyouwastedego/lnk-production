@@ -31,7 +31,7 @@ button { font: inherit; }
 .hero-image { z-index: -2; transform: scale(1.005); transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
 .hero-still, .hero-motion { position: absolute; inset: 0; background-size: cover; background-position: center 48%; transition: opacity .55s ease; }
 .hero-still { background-image: url('/images/last-day-summer-still.webp'); opacity: 1; }
-.hero-motion { background-image: url('/images/last-day-summer-hover.webp'); opacity: 0; }
+.hero-motion { opacity: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero:hover .hero-image { transform: scale(1.035); }
 .hero:hover .hero-motion { opacity: 1; }
 .hero:hover .hero-still { opacity: 0; }
