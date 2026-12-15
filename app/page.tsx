@@ -6,7 +6,6 @@ import { useState } from "react";
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const oldGameImages = [
-    "/images/last-day-summer-hover.webp",
     "/images/last-day-summer-still.webp",
     "/images/Аниме на закате_ трое на крыше гаражей.png",
     "/images/Аниме-портрет на фоне гаражей на закате.png",
