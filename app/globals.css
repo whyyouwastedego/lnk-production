@@ -155,3 +155,68 @@ h2 em { color: #d9a17c; }
   .upcoming-detail-hero { min-height: 520px; padding: 130px 7% 80px; }
   .upcoming-detail-hero h1 { font-size: 58px; letter-spacing: -3px; }
 }
+
+/* Homepage layout inspired by the section order and editorial rhythm of Sucker Punch */
+.sp-featured { position:relative; height:min(820px, calc(100svh - 82px)); min-height:650px; overflow:hidden; isolation:isolate; background:#211915; }
+.sp-featured-image { position:absolute; inset:0; z-index:-2; background:url('/images/last-day-summer-still.webp') center 48% / cover no-repeat; transform:scale(1.005); transition:transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.sp-featured:hover .sp-featured-image { transform:scale(1.025); }
+.sp-featured-shade { position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(13,11,10,.72),rgba(13,11,10,.25) 53%,rgba(13,11,10,.04)),linear-gradient(0deg,rgba(13,11,10,.64),transparent 42%,rgba(13,11,10,.22)); }
+.sp-featured-kicker,.sp-featured-bottom { position:absolute; left:6.1%; right:6.1%; display:flex; justify-content:space-between; color:rgba(241,232,221,.78); font-size:9px; letter-spacing:2px; }
+.sp-featured-kicker { top:34px; }
+.sp-featured-copy { position:absolute; left:11.5%; bottom:13%; max-width:720px; }
+.sp-eyebrow { margin:0; color:#e7b18b; font-size:9px; letter-spacing:2.8px; }
+.sp-featured-copy h1 { margin:24px 0 20px; font-size:clamp(68px,9vw,132px); line-height:.9; letter-spacing:-6px; font-weight:500; }
+.sp-featured-copy h1 em,.sp-intro-grid h2 em,.sp-manifesto h2 em,.sp-games-heading h2 em,.sp-game-card h3 em { color:#e0ad8e; font-family:'Playfair Display',Georgia,serif; font-weight:500; }
+.sp-featured-copy > p:not(.sp-eyebrow) { margin:0 0 32px; color:#e4d7ca; font-size:14px; }
+.sp-button { display:inline-flex; align-items:center; gap:20px; border:1px solid rgba(241,232,221,.6); padding:15px 19px; font-size:9px; letter-spacing:1.8px; transition:background .25s,border-color .25s; }
+.sp-button:hover { background:var(--orange); border-color:var(--orange); }
+.sp-featured-bottom { bottom:28px; }
+.sp-studio-intro { padding:90px 11.5% 105px; background:#171513; }
+.sp-section-number { border-bottom:1px solid #40352e; padding-bottom:18px; color:#e7b18b; font-size:9px; letter-spacing:2px; }
+.sp-section-number span { color:#a99584; }
+.sp-intro-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:12%; align-items:end; padding-top:65px; }
+.sp-intro-grid h2 { margin:0; font-size:clamp(48px,6.2vw,82px); line-height:.99; letter-spacing:-3.8px; font-weight:500; }
+.sp-intro-copy { max-width:440px; }
+.sp-intro-copy p { margin:0 0 28px; color:#c5b4a5; font-size:14px; line-height:2; }
+.sp-text-link { display:inline-flex; gap:12px; align-items:center; padding-bottom:10px; border-bottom:1px solid #76503b; color:#e7b18b; font-size:9px; letter-spacing:1.6px; }
+.sp-manifesto { min-height:440px; padding:105px 10%; background:#211d1a; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.sp-manifesto h2 { margin:25px 0 22px; font-size:clamp(52px,7vw,92px); line-height:.98; letter-spacing:-4px; font-weight:500; }
+.sp-manifesto > p:last-child { max-width:590px; margin:0; color:#b9a18d; font-size:13px; line-height:1.9; }
+.sp-games { padding:100px 6.1% 110px; background:#171513; }
+.sp-games-heading { display:flex; justify-content:space-between; align-items:end; padding-bottom:32px; border-bottom:1px solid #40352e; margin-bottom:34px; }
+.sp-games-heading h2 { margin:17px 0 0; font-size:clamp(46px,6vw,76px); letter-spacing:-3px; font-weight:500; }
+.sp-games-heading > span { padding-bottom:9px; color:#a99584; font-size:8px; letter-spacing:2px; }
+.sp-game-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.sp-game-card { position:relative; display:block; min-height:530px; overflow:hidden; isolation:isolate; background:#28201b; }
+.sp-game-image,.sp-zombie-art,.sp-game-card-shade { position:absolute; inset:0; }
+.sp-game-image { z-index:-3; background:url('/images/last-day-summer-still.webp') center / cover no-repeat; transition:transform 1s cubic-bezier(.2,.7,.2,1); }
+.sp-game-card:hover .sp-game-image { transform:scale(1.04); }
+.sp-zombie-art { z-index:-3; background:radial-gradient(ellipse at 70% 30%,rgba(125,75,49,.55),transparent 38%),linear-gradient(145deg,#29221d,#111312 60%,#1e1714); }
+.sp-zombie-glow { position:absolute; width:45%; aspect-ratio:1; right:12%; top:13%; border-radius:50%; background:rgba(148,68,43,.16); filter:blur(55px); }
+.sp-game-card-shade { z-index:-2; background:linear-gradient(180deg,rgba(10,9,8,.35),transparent 32%,rgba(10,9,8,.82)); }
+.sp-game-card-top { position:absolute; top:25px; left:27px; right:27px; display:flex; justify-content:space-between; gap:10px; color:#f1e8dd; font-size:8px; letter-spacing:1.7px; }
+.sp-game-card-bottom { position:absolute; left:30px; right:30px; bottom:30px; display:flex; align-items:end; justify-content:space-between; }
+.sp-game-card h3 { margin:0 0 22px; font-size:clamp(36px,4.2vw,58px); line-height:.98; letter-spacing:-2px; font-weight:500; }
+.sp-game-card-bottom span { color:#e4d7ca; font-size:8px; letter-spacing:1.8px; }
+.sp-game-card-bottom i { width:46px; height:46px; border:1px solid rgba(241,232,221,.65); border-radius:50%; display:grid; place-items:center; font-style:normal; transition:background .25s,transform .25s; }
+.sp-game-card:hover .sp-game-card-bottom i { background:var(--orange); transform:rotate(45deg); border-color:var(--orange); }
+@media(max-width:760px) {
+ .sp-featured { height:calc(88svh - 70px); min-height:590px; }
+ .sp-featured-image { background-position:35% center; }
+ .sp-featured-kicker,.sp-featured-bottom { left:7%; right:7%; font-size:7px; letter-spacing:1.2px; }
+ .sp-featured-copy { left:7%; right:6%; bottom:12%; }
+ .sp-featured-copy h1 { font-size:clamp(58px,13vw,88px); letter-spacing:-3.5px; }
+ .sp-featured-copy > p:not(.sp-eyebrow) { max-width:270px; font-size:13px; line-height:1.6; }
+ .sp-studio-intro { padding:70px 7% 78px; }
+ .sp-intro-grid { grid-template-columns:1fr; gap:34px; padding-top:45px; }
+ .sp-intro-grid h2 { font-size:clamp(45px,11vw,60px); letter-spacing:-2.5px; }
+ .sp-intro-copy p { font-size:13px; }
+ .sp-manifesto { min-height:370px; padding:80px 7%; }
+ .sp-manifesto h2 { font-size:clamp(46px,11vw,64px); letter-spacing:-2.5px; }
+ .sp-games { padding:75px 7% 80px; }
+ .sp-games-heading { align-items:flex-start; flex-direction:column; gap:18px; }
+ .sp-games-heading h2 { font-size:54px; }
+ .sp-game-grid { grid-template-columns:1fr; gap:16px; }
+ .sp-game-card { min-height:480px; }
+ .sp-game-card h3 { font-size:48px; }
+}
