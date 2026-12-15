@@ -1319,3 +1319,43 @@ body { border-top:0 !important; }
   height:1px;
   background:linear-gradient(90deg,transparent,rgba(225,229,218,.42),transparent);
 }
+
+
+/* Center the teaser as one compact group; avoid the inherited full-width inset box. */
+.sp-featured .horror-coming-soon {
+  inset:auto !important;
+  left:50% !important;
+  top:50% !important;
+  right:auto !important;
+  bottom:auto !important;
+  width:max-content !important;
+  max-width:calc(100% - 48px) !important;
+  display:flex !important;
+  justify-content:center !important;
+  align-items:center !important;
+  transform:translate(-50%,-50%) !important;
+  margin:0 !important;
+  text-align:center !important;
+}
+
+/* Extend the grass silhouette past both edges and add edge blades so it feels full-bleed. */
+.sp-featured.horror-preview::before {
+  left:-10vw !important;
+  right:-10vw !important;
+  width:auto !important;
+  height:48% !important;
+  background-image:
+    linear-gradient(78deg,transparent 0 1.2%,#102719 1.28% 1.48%,transparent 1.58% 4.2%,#0d2115 4.28% 4.5%,transparent 4.6%),
+    linear-gradient(102deg,transparent 0 3.4%,#19301e 3.48% 3.7%,transparent 3.8% 6.1%,#102719 6.18% 6.38%,transparent 6.48%),
+    linear-gradient(82deg,transparent 0 92.4%,#102719 92.48% 92.7%,transparent 92.8% 95.1%,#19301e 95.18% 95.4%,transparent 95.5%),
+    linear-gradient(98deg,transparent 0 96.2%,#0d2115 96.28% 96.5%,transparent 96.6%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 520' preserveAspectRatio='none'%3E%3Cg fill='%230b1b10'%3E%3Cpath d='M0 520Q24 300 48 110Q55 305 88 520Q92 280 140 70Q142 310 180 520Q210 340 226 155Q248 350 280 520Q305 270 350 90Q350 330 395 520Q420 310 460 180Q470 365 510 520Q535 260 590 55Q580 330 630 520Q660 330 700 130Q705 360 745 520Q770 260 820 80Q815 350 865 520Q900 310 935 155Q950 370 985 520Q1015 265 1060 70Q1055 350 1105 520Q1140 300 1180 145Q1190 370 1230 520Q1260 270 1310 80Q1305 360 1355 520Q1390 320 1430 150Q1440 370 1480 520Q1510 280 1560 100Q1550 360 1600 520Z'/%3E%3C/g%3E%3Cg fill='%23152b18'%3E%3Cpath d='M0 520Q30 360 80 245Q65 400 125 520Q160 360 205 210Q190 420 250 520Q300 350 345 220Q330 420 400 520Q445 360 490 230Q470 430 545 520Q585 340 640 205Q625 420 700 520Q740 360 790 225Q775 420 850 520Q890 350 940 215Q925 420 1000 520Q1040 355 1090 225Q1075 430 1150 520Q1190 360 1240 220Q1225 430 1300 520Q1340 355 1390 225Q1375 430 1450 520Q1490 360 1540 225Q1525 430 1600 520Z'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(0deg,rgba(5,13,8,.98),rgba(5,13,8,0) 88%) !important;
+  background-size:100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100% !important;
+  background-position:bottom !important;
+  background-repeat:no-repeat !important;
+}
+@media(max-width:760px) {
+  .sp-featured.horror-preview::before { height:38% !important; }
+  .sp-featured .horror-coming-soon { max-width:calc(100% - 36px) !important; }
+}
