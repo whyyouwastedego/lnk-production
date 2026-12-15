@@ -1213,3 +1213,40 @@ body { border-top:0 !important; }
   filter:blur(2.2px) brightness(.48) saturate(.62) contrast(1.05) !important;
   transform:scale(1.04) !important;
 }
+
+
+/* Final hero title positioning: keep the complete title inside the viewport. */
+.sp-featured-copy {
+  position:absolute !important;
+  left:clamp(34px,10vw,190px) !important;
+  right:90px !important;
+  bottom:13% !important;
+  width:auto !important;
+  max-width:760px !important;
+  transform:none !important;
+  overflow:visible !important;
+}
+.featured-title-link {
+  display:block !important;
+  width:max-content !important;
+  max-width:100% !important;
+  transform:none !important;
+}
+.sp-featured-copy h1 {
+  align-items:flex-start !important;
+  text-align:left !important;
+  width:max-content !important;
+  max-width:100% !important;
+  overflow:visible !important;
+}
+@media(max-width:760px) {
+  .sp-featured-copy {
+    left:24px !important;
+    right:64px !important;
+    bottom:12% !important;
+  }
+  .sp-featured-copy h1 {
+    font-size:clamp(42px,10vw,68px) !important;
+    letter-spacing:-1.8px !important;
+  }
+}
