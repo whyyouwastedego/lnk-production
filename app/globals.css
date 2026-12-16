@@ -1839,7 +1839,7 @@ body { border-top:0 !important; }
   width:min(43vw,700px) !important;
 }
 .sp-featured.hero-copy-aligned .sp-featured-copy::before {
-  content:"LNK PRODUCTION  /  ИЗДАНО";
+  content:"LNK PRODUCTION";
   display:flex;
   align-items:center;
   gap:12px;
