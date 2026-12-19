@@ -94,7 +94,7 @@ export default function Home() {
             <div className="sp-game-card-bottom"><div><h3>Последний<br /><em>день лета</em></h3><span>ПЕРЕЙТИ К ИГРЕ</span></div><i><ArrowUpRight size={20} /></i></div>
           </a>
           <a className="sp-game-card sp-game-zombie" href="/games/after-the-outbreak">
-            <div className="sp-zombie-art"><span className="sp-zombie-glow" /></div>
+            <div className="sp-zombie-art" role="img" aria-label="Персонаж из новой игры про зомби" />
             <div className="sp-game-card-shade" />
             <div className="sp-game-card-top"><span>SURVIVAL HORROR</span><span>В РАЗРАБОТКЕ</span></div>
             <div className="sp-game-card-bottom"><div><h3>Когда мир<br /><em>затихает навсегда.</em></h3><span>ПЕРЕЙТИ К ПРОЕКТУ</span></div><i><ArrowUpRight size={20} /></i></div>
