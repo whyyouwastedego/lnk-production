@@ -191,17 +191,18 @@ h2 em { color: #d9a17c; }
 .sp-game-image,.sp-zombie-art,.sp-game-card-shade { position:absolute; inset:0; }
 .sp-game-image { z-index:-3; background:url('/images/last-day-summer-still.webp') center / cover no-repeat; transition:transform 1s cubic-bezier(.2,.7,.2,1); }
 .sp-game-card:hover .sp-game-image { transform:scale(1.04); }
-.sp-zombie-art { z-index:-3; background:linear-gradient(180deg,rgba(8,10,12,.06),rgba(8,10,12,.2)),url('/images/zombie-game.webp') center 38% / cover no-repeat; transition:transform 1s cubic-bezier(.2,.7,.2,1); }
+.sp-zombie-art { z-index:0; background:linear-gradient(180deg,rgba(8,10,12,.06),rgba(8,10,12,.2)),url('/images/zombie-game.webp') center 38% / cover no-repeat; transition:transform 1s cubic-bezier(.2,.7,.2,1); }
 .sp-game-card:hover .sp-zombie-art { transform:scale(1.04); }
 .outbreak-hero-art,.outbreak-hero-shade { position:absolute; inset:0; pointer-events:none; }
-.outbreak-hero-art { background:url('/images/zombie-game.webp') center 34% / cover no-repeat; opacity:.88; }
-.outbreak-hero-shade { background:linear-gradient(90deg,rgba(13,11,10,.78),rgba(13,11,10,.35) 58%,rgba(13,11,10,.12)),linear-gradient(0deg,#171513 0%,rgba(23,21,19,.08) 48%,rgba(23,21,19,.35)); }
+.outbreak-hero-art { z-index:0; background:url('/images/zombie-game.webp') center 34% / cover no-repeat; opacity:.88; }
+.outbreak-hero-shade { z-index:1; background:linear-gradient(90deg,rgba(13,11,10,.78),rgba(13,11,10,.35) 58%,rgba(13,11,10,.12)),linear-gradient(0deg,#171513 0%,rgba(23,21,19,.08) 48%,rgba(23,21,19,.35)); }
 .upcoming-detail-hero { position:relative; isolation:isolate; overflow:hidden; background:#171513; }
-.upcoming-detail-hero > *:not(.outbreak-hero-art):not(.outbreak-hero-shade) { position:relative; z-index:1; }
+.upcoming-detail-hero > *:not(.outbreak-hero-art):not(.outbreak-hero-shade) { position:relative; z-index:2; }
+.sp-game-card-top,.sp-game-card-bottom { z-index:2; }
 .upcoming-detail-hero h1 { max-width:900px; text-shadow:0 3px 28px rgba(0,0,0,.24); }
 
 .sp-zombie-glow { position:absolute; width:45%; aspect-ratio:1; right:12%; top:13%; border-radius:50%; background:rgba(148,68,43,.16); filter:blur(55px); }
-.sp-game-card-shade { z-index:-2; background:linear-gradient(180deg,rgba(10,9,8,.35),transparent 32%,rgba(10,9,8,.82)); }
+.sp-game-card-shade { z-index:1; background:linear-gradient(180deg,rgba(10,9,8,.35),transparent 32%,rgba(10,9,8,.82)); }
 .sp-game-card-top { position:absolute; top:25px; left:27px; right:27px; display:flex; justify-content:space-between; gap:10px; color:#f1e8dd; font-size:8px; letter-spacing:1.7px; }
 .sp-game-card-bottom { position:absolute; left:30px; right:30px; bottom:30px; display:flex; align-items:end; justify-content:space-between; }
 .sp-game-card h3 { margin:0 0 22px; font-size:clamp(36px,4.2vw,58px); line-height:.98; letter-spacing:-2px; font-weight:500; }
