@@ -18,7 +18,9 @@ export default function UpcomingGamePage() {
         </nav>
         <a className="topbar-cta" href="/#games">ВСЕ ПРОЕКТЫ <ArrowUpRight size={14} /></a>
       </header>
-      <section className="upcoming-detail-hero">\n        <div className="outbreak-hero-art" role="img" aria-label="Персонаж из новой игры про зомби" />\n        <div className="outbreak-hero-shade" />
+      <section className="upcoming-detail-hero">
+        <div className="outbreak-hero-art" role="img" aria-label="Персонаж из новой игры про зомби" />
+        <div className="outbreak-hero-shade" />
         <p className="overline">СКОРО · LNK PRODUCTION</p>
         <h1>Когда мир<br />затихает <em>навсегда.</em></h1>
         <p>История о выживании в мире, который уже не будет прежним.</p>
