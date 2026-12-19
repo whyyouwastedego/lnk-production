@@ -6,7 +6,7 @@ import { useState } from "react";
 export default function LastDayOfSummerPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
-    <main className="game-page">
+    <main className="game-page last-day-of-summer">
       <header className="topbar">
         <a className="brand" href="/" aria-label="LNK Production home">
           <span className="brand-mark">lnk<span>.</span></span>
@@ -22,7 +22,7 @@ export default function LastDayOfSummerPage() {
       </header>
 
       <section className="title-game-hero">
-        <video className="title-game-video" muted loop playsInline controls preload="none" poster="/images/last-day-summer-hover.webp">
+        <video className="title-game-video" muted loop playsInline controls preload="none" poster="/images/last-day-summer-still.webp">
           <source src="/images/InHouse.mp4" type="video/mp4" />
         </video>
         <div className="title-game-video-shade" />

@@ -1,3 +1,4 @@
+import Gallery from "./Gallery";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 export const metadata = {
@@ -7,7 +8,7 @@ export const metadata = {
 
 export default function UpcomingGamePage() {
   return (
-    <main className="game-page">
+    <main className="game-page after-the-outbreak">
       <header className="topbar">
         <a className="brand" href="/" aria-label="LNK Production home">
           <span className="brand-mark">lnk<span>.</span></span>
@@ -36,6 +37,7 @@ export default function UpcomingGamePage() {
           </div>
         </div>
       </section>
+      <Gallery />
       <footer className="footer">
         <a className="footer-brand" href="/">lnk<span>.</span></a>
         <span>© 2026 LNK PRODUCTION. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>

@@ -1,0 +1,140 @@
+.terrain {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  transition: background-color 2.4s, color 2s;
+}
+.terrain :is(h2 em, p, .sp-text-link, .sp-games-heading > span),
+.studio-home .footer, .studio-home .brand-mark, .studio-home .brand-caption {
+  transition: color 2s, border-color 2s, background-color 2.4s;
+}
+.horror-preview-active .terrain, .horror-preview-active .footer {
+  background-color: #101615;
+  color: #d3d8ce;
+}
+.horror-preview-active .sp-manifesto { background-color: #19201e; }
+.horror-preview-active .terrain :is(h2 em, .sp-text-link) { color: #a7b49c; border-color: #515c51; }
+.horror-preview-active .terrain :is(p, .sp-games-heading > span),
+.horror-preview-active .brand-caption { color: #a1aaa2; }
+.horror-preview-active .brand-mark {
+  background: url('/images/grain.webp') text;
+}
+.horror-preview-active .brand-mark { color: rgb(217 228 214 / 74%); }
+
+.story-line { display: grid; }
+.story-line > span { grid-area: 1 / 1; align-self: center; transition: opacity 1s .95s; }
+.story-line > [aria-hidden=true] { opacity: 0; transition-delay: 0s; user-select: none; }
+.sp-games-heading .story-line { text-transform: uppercase; }
+.whisper {
+  position: absolute;
+  top: 26px;
+  right: 11.5%;
+  color: #929e90;
+  font: italic 14px Georgia, serif;
+  letter-spacing: .04em;
+  pointer-events: none;
+  animation: whisper 3.2s 18s both;
+}
+@keyframes whisper { from { opacity: 0; } to { opacity: .68; } }
+
+/* Only the margin layers move. Keep all copy and links above them. */
+.terrain::before, .terrain::after, .undergrowth, .undergrowth::before, .undergrowth::after,
+.sp-zombie-art::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0;
+}
+.terrain::before, .terrain::after, .undergrowth, .sp-zombie-art::after {
+  opacity: 0;
+  transition: opacity 1.65s;
+}
+.terrain::before, .terrain::after, .undergrowth { z-index: -1; }
+.terrain::before {
+  background: url('/images/grain.webp');
+  mask-image: radial-gradient(ellipse, transparent 10%, black);
+}
+.horror-preview-active .terrain::before { opacity: .055; }
+.terrain::after, .sp-zombie-art::after {
+  top: 62%;
+  background: radial-gradient(ellipse at 24% 76%, #a5b4ac55, transparent 48%),
+              radial-gradient(ellipse at 80% 87%, #c3cdc733, transparent 57%);
+}
+.horror-preview-active .terrain::after { opacity: .32; transition-duration: 2.7s; }
+.undergrowth {
+  background: url('/images/bank.webp') left bottom / auto 70% no-repeat;
+  transform: translateY(36px);
+  transition: opacity 1.6s, transform 2s;
+  mask-image: linear-gradient(90deg, black, transparent 12%, transparent 88%, black);
+}
+.undergrowth::before, .undergrowth::after {
+  background: url('/images/fern.webp') left bottom / auto 63% no-repeat;
+  transform-origin: left bottom;
+}
+.undergrowth::after {
+  background-image: url('/images/rush.webp');
+  background-size: auto 49%;
+  scale: -1 1;
+  transform-origin: center bottom;
+}
+.sp-manifesto .undergrowth {
+  scale: -1 1;
+  mask-image: linear-gradient(90deg, black 2%, transparent 20%, transparent 84%, black);
+}
+.sp-manifesto .undergrowth::before { background-size: auto 86%; }
+.sp-manifesto .undergrowth::after { background-size: auto 75%; }
+.sp-games .undergrowth { height: 310px; top: auto; mask-image: linear-gradient(black,black); }
+.sp-games .undergrowth::before { background-size: auto 39%; }
+.horror-preview-active .undergrowth {
+  opacity: .95;
+  transform: none;
+  transition: opacity 2s .5s, transform 2.6s .2s;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .horror-preview-active .undergrowth::before { animation: breeze 8s ease-in-out infinite alternate; }
+  .horror-preview-active .sp-manifesto .undergrowth::before { animation-delay: -5s; }
+}
+@keyframes breeze { to { transform: skewX(1.3deg); } }
+
+.sp-game-image {
+  background: url('/images/last-day-summer-still.webp') center / cover;
+  transition: transform 1.6s, filter 1.4s;
+}
+.sp-zombie-art {
+  background: url('/images/outbreak.jpg') 51% 30% / cover;
+  transition: transform 2.8s, filter 2s;
+}
+.sp-game-card:is(:hover, :focus-visible) .sp-game-image {
+  transform: scale(1.04);
+  filter: sepia(.14) saturate(1.1) brightness(1.04);
+}
+.sp-game-card:is(:hover, :focus-visible) .sp-zombie-art {
+  transform: scale(1.055);
+  filter: brightness(.84) saturate(.8);
+}
+.sp-game-card:is(:hover, :focus-visible) .sp-zombie-art::after {
+  top: 0;
+  opacity: .72;
+  background-color: #36586930;
+}
+@media (max-width: 760px) {
+  .terrain .undergrowth { height: 170px; top: auto; mask-image: linear-gradient(black,black); }
+  .terrain .undergrowth::before, .terrain .undergrowth::after,
+  .terrain .undergrowth { background-size: auto 48%; }
+  .terrain .undergrowth::after { background-size: auto 36%; }
+  .sp-manifesto .undergrowth { height: 210px; background-size: auto 28%; }
+  .sp-manifesto .undergrowth::after { background-size: auto 55%; }
+  .sp-games .undergrowth { background-size: auto 62%; }
+  .sp-games .undergrowth::before { display: none; }
+  .sp-intro-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 380px) {
+  .sp-game-card-bottom { left: 18px; right: 18px; }
+  .sp-game-card h3 { font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .studio-home :is(.terrain, .terrain *, .brand-mark, .brand-caption, .footer),
+  .terrain::before, .terrain::after, .sp-zombie-art::after { transition: none; }
+  .sp-game-card:is(:hover, :focus-visible) :is(.sp-game-image, .sp-zombie-art) { transform: none; }
+  .whisper { animation-duration: .01s; }
+}

@@ -1,7 +1,23 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import type { ReactNode } from "react";
 import { useState } from "react";
+
+import "./atmosphere.css";
+
+function StoryLine({ infected, children, alternate }: {
+  infected: boolean;
+  children: ReactNode;
+  alternate: ReactNode;
+}) {
+  return (
+    <span className="story-line">
+      <span aria-hidden={infected}>{children}</span>
+      <span aria-hidden={!infected}>{alternate}</span>
+    </span>
+  );
+}
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -56,7 +72,7 @@ export default function Home() {
           <button type="button" onClick={showNext} aria-label="Следующее изображение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 4.5 9 7.5-9 7.5" /></svg></button>
         </div>
         <div className="hero-slide-indicator" role="group" aria-label="Выбор фотографии">
-          {heroImages.map((image, index) => <button key={image} type="button" className={index === heroIndex ? "active" : ""} onClick={() => setHeroIndex(index)} aria-label={`Фотография ${index + 1} из ${heroImages.length}`} aria-current={index === heroIndex ? "true" : undefined} />)}
+          {heroImages.map((image, index) => <button key={image + index} type="button" className={index === heroIndex ? "active" : ""} onClick={() => setHeroIndex(index)} aria-label={`Фотография ${index + 1} из ${heroImages.length}`} aria-current={index === heroIndex ? "true" : undefined} />)}
         </div>
         {isHorrorSlide && <div className="horror-coming-soon">СКОРО</div>}
         <div className="sp-featured-copy">
@@ -65,9 +81,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={isHorrorSlide ? "sp-studio-intro horror-corrupted" : "sp-studio-intro"} id="studio">
+      <section className="sp-studio-intro terrain" id="studio">
+        <div className="undergrowth" aria-hidden="true" />
+        {isHorrorSlide && <small key={heroIndex} className="whisper">Ты всё ещё здесь?</small>}
         <div className="sp-intro-grid">
-          <h2>Создаём игры,<br />в которых <em>живут истории.</em></h2>
+          <h2>
+            <StoryLine infected={isHorrorSlide} alternate={<>Некоторые истории<br /><em>переживут нас.</em></>}>
+              Создаём игры,<br />в которых <em>живут истории.</em>
+            </StoryLine>
+          </h2>
           <div className="sp-intro-copy">
             <p>LNK Production — независимая игровая студия. Мы работаем над собственными проектами, создаём игровые миры и рассказываем истории, к которым хочется возвращаться.</p>
             <a className="sp-text-link" href="mailto:hello@lnkproduction.com">СВЯЗАТЬСЯ С НАМИ <ArrowUpRight size={15} /></a>
@@ -75,16 +97,26 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={isHorrorSlide ? "sp-manifesto horror-corrupted" : "sp-manifesto"}>
+      <section className="sp-manifesto terrain">
+        <div className="undergrowth" aria-hidden="true" />
         <p className="sp-eyebrow">НАШ ПОДХОД</p>
-        <h2>Мы любим создавать<br /><em>новые миры.</em></h2>
+        <h2>
+          <StoryLine infected={isHorrorSlide} alternate={<>Не все миры<br /><em>можно спасти.</em></>}>
+            Мы любим создавать<br /><em>новые миры.</em>
+          </StoryLine>
+        </h2>
         <p>От первой идеи до последнего кадра — внимание к деталям, атмосфере и самому главному: истории, которую мы хотим рассказать.</p>
       </section>
 
-      <section className={isHorrorSlide ? "sp-games horror-corrupted" : "sp-games"} id="games">
+      <section className="sp-games terrain" id="games">
+        <div className="undergrowth" aria-hidden="true" />
         <div className="sp-games-heading">
           <div><h2>Наши <em>игры</em></h2></div>
-          <span>МИРЫ, КОТОРЫЕ МЫ СОЗДАЁМ</span>
+          <span>
+            <StoryLine infected={isHorrorSlide} alternate="Миры, которые мы потеряли">
+              Миры, которые мы создаём
+            </StoryLine>
+          </span>
         </div>
         <div className="sp-game-grid">
           <a className="sp-game-card sp-game-summer" href="/games/last-day-of-summer">
