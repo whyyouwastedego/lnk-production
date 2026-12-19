@@ -1,4 +1,4 @@
-import Gallery from "./Gallery";
+import HeroPhoto from "./HeroPhoto";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 export const metadata = {
@@ -20,8 +20,8 @@ export default function UpcomingGamePage() {
         <a className="topbar-cta" href="/#games">ВСЕ ПРОЕКТЫ <ArrowUpRight size={14} /></a>
       </header>
       <section className="upcoming-detail-hero">
-        <div className="outbreak-hero-art" role="img" aria-label="Персонаж из новой игры про зомби" />
-        <div className="outbreak-hero-shade" />
+        <HeroPhoto />
+
         <p className="overline">СКОРО · LNK PRODUCTION</p>
         <h1>Когда мир<br />затихает <em>навсегда.</em></h1>
         <p>История о выживании в мире, который уже не будет прежним.</p>
@@ -37,7 +37,7 @@ export default function UpcomingGamePage() {
           </div>
         </div>
       </section>
-      <Gallery />
+
       <footer className="footer">
         <a className="footer-brand" href="/">lnk<span>.</span></a>
         <span>© 2026 LNK PRODUCTION. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>

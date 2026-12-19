@@ -1,0 +1,62 @@
+.outbreak-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: #100e0d;
+  cursor: zoom-in;
+}
+.outbreak-photo img {
+  object-fit: cover;
+  object-position: 51% 20%;
+  transform: translateX(22%);
+  mask-image: linear-gradient(90deg, transparent, black 44%);
+}
+.outbreak-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #100e0d 22%, transparent 76%),
+              linear-gradient(0deg, #171513, transparent 43%);
+}
+.upcoming-detail-hero > :is(h1, p) {
+  position: relative;
+  pointer-events: none;
+}
+.outbreak-photo:focus-visible { outline: 2px solid #e0ad8e; outline-offset: -4px; }
+.outbreak-viewer {
+  position: fixed;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #060807;
+  border: 0;
+  padding: 0;
+  cursor: zoom-out;
+}
+.outbreak-viewer img { object-fit: contain; }
+.outbreak-viewer button {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: 48px;
+  height: 48px;
+  background: #06080799;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+html:has(.outbreak-viewer[open]) { overflow: hidden; }
+
+@media (max-width: 760px) {
+  .outbreak-photo img {
+    transform: none;
+    object-position: 51% top;
+    mask-image: none;
+  }
+  .outbreak-photo::after {
+    background: linear-gradient(0deg, #171513, #100e0dba 41%, transparent 72%);
+  }
+}
